@@ -28,15 +28,17 @@ Dự án đã nâng cấp lên **Workflow v2.1 — Tự động hóa 100% (Zero 
 4. **Cột tiếng Anh (`en`, `.eng.hidden`, nút EN trong `*Bilingual`) bất khả xâm phạm:** `0` byte thay đổi trên cột EN ở mọi bước dịch, chuẩn hóa MathML, hay sửa lỗi.
 5. **Cấm `replaceAll` mù theo từ khóa:** Mọi lần vá lỗi phải định vị chính xác `(Trang, Mã khối, Câu khớp duy nhất 1 lần)` trên bản chụp snapshot bất biến.
 6. **Cấm hộp trắng `#ffffff` & OCR fallback khi dịch ảnh:** Luôn dựng lại trực tiếp từ ảnh gốc EN bằng Seamless Inpainting + Vector SVG (`pipeline-v2/image_pipeline_v2.js`), khớp 100% `W×H` gốc.
-7. **Single Source of Truth xuất bản:** Mọi sách biên dịch và xuất bản thẳng vào [`bot-web/`](bot-web/) (gồm sẵn toàn bộ mã nguồn web BỘT + 26 đầu sách Giai đoạn 1, không chứa dữ liệu phản biện `comments.json`) để chạy local hoặc deploy trực tiếp lên Cloudflare Pages (`npm run deploy:bot`).
+7. **Single Source of Truth xuất bản (Kiến trúc 2 Repo):** Toàn bộ mã nguồn Web BỘT và dữ liệu 26 sách nằm tại repo đi kèm [`Liberian-Book/web-site`](https://github.com/Liberian-Book/web-site) (đặt cạnh `translate-agents/` tại `../web-site/`). Mọi script `pipeline-v2` tự nhận diện `../web-site/` (không xuất dữ liệu phản biện `comments.json`).
 
 ---
 
-## Lệnh Chuẩn Pipeline v2.1 (Chạy độc lập ngay trong thư mục repo)
+## Lệnh Chuẩn Pipeline v2.1 (Chạy từ thư mục `translate-agents/`)
 
 ```bash
-# 0. Cài đặt phụ thuộc & cấu hình API (lần đầu clone)
-npm install
+# 0. Clone 2 repo đặt cạnh nhau & cài phụ thuộc (lần đầu)
+git clone https://github.com/Liberian-Book/translate-agents.git
+git clone https://github.com/Liberian-Book/web-site.git
+cd translate-agents && npm install
 cp .env.example .env   # điền OPENAI_API_KEY và OPENAI_BASE_URL
 
 # Bước 0: Khởi tạo Hồ sơ Quy chuẩn sách mới từ URL OpenStax
@@ -58,16 +60,16 @@ node pipeline-v2/image_pipeline_v2.js --inventory      --book <slug>
 node pipeline-v2/image_pipeline_v2.js --contact-sheets --book <slug>
 node pipeline-v2/image_pipeline_v2.js --verify         --book <slug>
 
-# Bước 6: Build BỘT Clean JSON thẳng vào bot-web/ (tự cập nhật books.json, bảo toàn 26 sách cũ, không xuất comments)
+# Bước 6: Build BỘT Clean JSON thẳng vào ../web-site/ (tự cập nhật books.json, bảo toàn 26 sách cũ, không xuất comments)
 node pipeline-v2/build_bot_v2.js --book <slug>
 
 # Bước 4B: Việt hóa Công thức MathML & định dạng số/USD trên BỘT JSON (chỉ vế VI, 0 byte chạm EN)
 node pipeline-v2/localize_mathml_v2.js --book <slug> --apply
 
-# Bước 7: Chạy Hệ thống Audit 6 Tầng Toàn diện trên bot-web/ + Chrome thật (bắt buộc PASS)
+# Bước 7: Chạy Hệ thống Audit 6 Tầng Toàn diện trên ../web-site/ + Chrome thật (bắt buộc PASS)
 node pipeline-v2/audit_book_v2.js --book <slug> --chrome --strict
 
-# Bước 8: Chạy thử web BỘT cục bộ hoặc Deploy Cloudflare Pages
-npx wrangler pages dev bot-web
+# Bước 8: Chạy thử cục bộ hoặc Deploy / Push ../web-site/ lên Liberian-Book/web-site
+npm run dev:bot
 npm run deploy:bot
 ```

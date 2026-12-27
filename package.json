@@ -12,8 +12,8 @@
     "build:book": "node pipeline-v2/build_bot_v2.js",
     "audit:book": "node pipeline-v2/audit_book_v2.js",
     "truth-packs": "node pipeline-v2/build_domain_truth_packs.js",
-    "dev:bot": "npx wrangler pages dev bot-web",
-    "deploy:bot": "npx wrangler pages deploy bot-web --project-name bot-liberosis"
+    "dev:bot": "npx wrangler pages dev ../web-site",
+    "deploy:bot": "npx wrangler pages deploy ../web-site --project-name bot-liberosis"
   },
   "dependencies": {
     "axios": "^1.16.0",

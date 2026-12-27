@@ -16,12 +16,12 @@ flowchart TD
     B2 --> B3["Bước 3: Khóa Cấu trúc 3 Vùng (ToC) & Dry-run Tự kiểm"]
     B3 --> B4["Bước 4: Dịch Văn bản (api_translate_v2.js)<br/>+ Pass MathML & Chỉ số (localize_mathml_v2.js)"]
     B3 --> B5["Bước 5: Dịch Ảnh 13 Tiêu chí (image_pipeline_v2.js)<br/>(Inventory 100% + Seamless SVG + Vision Critic Auto-Retry)"]
-    B4 --> B6["Bước 6: Build BỘT Clean JSON vào bot-web/<br/>(pipeline-v2/build_bot_v2.js)"]
+    B4 --> B6["Bước 6: Build BỘT Clean JSON vào ../web-site/<br/>(pipeline-v2/build_bot_v2.js)"]
     B5 --> B6
     B6 --> B7["Bước 7: HỆ THỐNG AUDIT 6 TẦNG (Zero-Leak Hard Gate)<br/>(audit_book_v2.js + Independent LLM Semantic Critic)"]
     B7 -- "Còn lỗi (>0)" --> FIX["Vá Phẫu Thuật Tự động (KHÔNG replaceAll mù)"]
     FIX --> B7
-    B7 -- "PASS 6/6 Tầng" --> B8["Bước 8: Deploy bot-web/ Cloudflare Pages<br/>+ Tự làm giàu Kho Lĩnh vực"]
+    B7 -- "PASS 6/6 Tầng" --> B8["Bước 8: Push Liberian-Book/web-site & Deploy Pages<br/>+ Tự làm giàu Kho Lĩnh vực"]
 ```
 
 ---
@@ -65,8 +65,8 @@ flowchart TD
 5. **Vision Critic Auto-Retry:** Xuất Contact Sheets cặp `EN | VI` 100% (`--contact-sheets`) → Vision Critic chấm 13 tiêu chí → tự sửa & render lại các hình `FAIL` (tối đa 2 vòng) → `--verify` đạt `0` lỗi.
 
 ### Bước 6: Đóng gói BỘT Clean JSON & Chuẩn hóa 100% Liên kết (`pipeline-v2/build_bot_v2.js`)
-- Chạy `node pipeline-v2/build_bot_v2.js --book <slug>`: biên dịch trực tiếp từ `books/<slug>/chapter-*/05-translated/*.html` (hoặc `.html/` cũ) sang `bot-web/` (không cần bước trung gian).
-- Tự đọc `book-style-sheet.json` để chèn/cập nhật thẻ sách vào `bot-web/data/books/books.json` (bảo toàn 100% các sách hiện có), không xuất `comments.json`.
+- Chạy `node pipeline-v2/build_bot_v2.js --book <slug>`: biên dịch trực tiếp từ `books/<slug>/chapter-*/05-translated/*.html` (hoặc `.html/` cũ) sang repo website đi kèm `../web-site/` (`Liberian-Book/web-site`).
+- Tự đọc `book-style-sheet.json` để chèn/cập nhật thẻ sách vào `../web-site/data/books/books.json` (bảo toàn 100% các sách hiện có), không xuất `comments.json`.
 - Tự động unwrap `<mjx-container>`, strip `<annotation-xml>`, viết lại 100% đường dẫn ảnh nội tuyến trong bảng/callout/danh sách (bảo toàn ảnh EN trong vế `.eng` ở chế độ Song ngữ) **trước khi** dọn ảnh thừa.
 
 ### Bước 7: Hệ thống Audit 6 Tầng Toàn diện (`pipeline-v2/audit_book_v2.js`)
@@ -79,6 +79,6 @@ Chạy trực tiếp trên dữ liệu BỘT JSON + kho ảnh live + Chrome th�
 - **Tầng 6:** Headless Chrome E2E (`0` JS error, `0` 404, `0` ảnh vỡ, `0` lỗi DOM) + Live SHA-256.
 
 ### Bước 8: Deploy Live, Cập nhật Kho Tri thức & Giao thức Vá 4 Đợt
-- Chạy thử cục bộ (`npx wrangler pages dev bot-web`) và deploy `bot-web/` lên Cloudflare Pages (`npm run deploy:bot`) → xác minh HTTP 200 & Chrome trực tiếp trên production.
+- Chạy thử cục bộ (`npm run dev:bot`), push `../web-site/` lên `Liberian-Book/web-site` và/hoặc deploy lên Cloudflare Pages (`npm run deploy:bot`) → xác minh HTTP 200 & Chrome trực tiếp trên production.
 - Chạy lại `npm run truth-packs` sau khi hoàn tất sách mới để cập nhật tri thức vào 6 Kho Lĩnh vực.
 - Nếu biên tập viên có phản hồi hậu kiểm sau xuất bản: áp dụng **Giao thức Vá Phẫu Thuật 4 Đợt** (Snapshot bất biến → Dry-run khớp duy nhất 1 lần → Đợt 1 Câu chữ → Đợt 2 Hiển thị/Link/MathML/Số → Đợt 3 Dịch bổ sung chèn từ cuối lên đầu → Đợt 4 Ảnh → Kiểm toán `0` câu thay lan, `0` byte lệch EN). Chi tiết tại [audit-6-layers.md](../.agents/skills/openstax-translate-v2/references/audit-6-layers.md).

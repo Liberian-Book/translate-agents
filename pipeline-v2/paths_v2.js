@@ -17,15 +17,19 @@ const STANDARDS_DIR = path.join(REPO_ROOT, 'standards');
 function resolveBotDir(cliBotDir) {
   if (cliBotDir) return path.resolve(cliBotDir);
   if (process.env.BOT_DIR) return path.resolve(process.env.BOT_DIR);
-  const inRepoBot = path.join(REPO_ROOT, 'bot-web');
-  if (fs.existsSync(path.join(inRepoBot, 'data', 'books', 'books.json')) || fs.existsSync(path.join(inRepoBot, 'index.html'))) {
-    return inRepoBot;
+  const siblingWebSite = path.join(PARENT_ROOT, 'web-site');
+  if (fs.existsSync(path.join(siblingWebSite, 'data', 'books', 'books.json'))) {
+    return siblingWebSite;
   }
   const parentBot = path.join(PARENT_ROOT, 'bot-preview');
-  if (fs.existsSync(path.join(parentBot, 'data', 'books', 'books.json')) || fs.existsSync(path.join(parentBot, 'index.html'))) {
+  if (fs.existsSync(path.join(parentBot, 'data', 'books', 'books.json'))) {
     return parentBot;
   }
-  return inRepoBot;
+  const inRepoBot = path.join(REPO_ROOT, 'bot-web');
+  if (fs.existsSync(path.join(inRepoBot, 'data', 'books', 'books.json'))) {
+    return inRepoBot;
+  }
+  return siblingWebSite;
 }
 
 function resolveBookDir(bookSlug, cliBooksRoot) {
