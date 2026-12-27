@@ -1,42 +1,29 @@
 {
-  "name": "cyberkbooks",
-  "bin": {
-    "cyberkbooks": "./bin/cyberkbooks.js"
-  },
+  "name": "openstax-translate-agents",
+  "version": "2.1.0",
+  "description": "Zero-HITL Phase 2 OpenStax textbook translation pipeline (text, MathML, figures, Clean JSON) and BỘT reader portal",
   "scripts": {
-    "scrape": "node agents/agent-scrape/scripts/skill-scrape.js",
-    "cleanup": "node agents/agent-scrape/scripts/skill-cleanup.js",
-    "prep": "node agents/agent-translate/scripts/prep_html.js",
-    "translate": "node agents/agent-translate/scripts/translate.js",
-    "translate:images": "node agents/agent-translate/scripts/translate-images.js",
-    "terms": "node agents/agent-analyze/scripts/term-extract.js",
-    "review:integrity": "python3 agents/agent-review/scripts/integrity-check.py",
-    "review:glossary": "python3 agents/agent-review/scripts/glossary-check.py",
-    "review:start": "python3 agents/agent-review/scripts/start-review-round.py",
-    "review:apply": "python3 agents/agent-translate/scripts/apply-review-fixes.py",
-    "build:book": "python3 agents/agent-archive/scripts/build-preview.py",
-    "build:preview": "python3 agents/agent-archive/scripts/build-preview.py data/entrepreneurship",
-    "build:site": "node scripts/build-site.mjs",
-    "e2e": "npx playwright test",
-    "dev:site": "npm run build:site && npm --prefix apps/web-site run dev:built",
-    "deploy": "npm run build:book && npm run build:site && npm --prefix apps/web-site run deploy:built",
-    "asm": "bun run .agents/skills/asimov-core/scripts/asm.ts"
+    "init:book": "node pipeline-v2/init_book_v2.js",
+    "scrape:book": "node pipeline-v2/scrape_openstax_v2.js",
+    "glossary:book": "node pipeline-v2/glossary_v2.js",
+    "translate:book": "node pipeline-v2/api_translate_v2.js",
+    "mathml:book": "node pipeline-v2/localize_mathml_v2.js",
+    "images:book": "node pipeline-v2/image_pipeline_v2.js",
+    "build:book": "node pipeline-v2/build_bot_v2.js",
+    "audit:book": "node pipeline-v2/audit_book_v2.js",
+    "truth-packs": "node pipeline-v2/build_domain_truth_packs.js",
+    "dev:bot": "npx wrangler pages dev bot-web",
+    "deploy:bot": "npx wrangler pages deploy bot-web --project-name bot-liberosis"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1091.0",
-    "@inquirer/prompts": "^8.5.2",
     "axios": "^1.16.0",
-    "chalk": "^5.6.2",
     "cheerio": "^1.2.0",
-    "commander": "^15.0.0",
-    "dotenv": "^17.4.2",
+    "dotenv": "^16.4.5",
     "html-to-docx": "^1.8.0",
-    "ora": "^9.4.1",
+    "pdf-lib": "^1.17.1",
     "puppeteer": "^24.43.0",
-    "sharp": "^0.35.3",
-    "tesseract.js": "^7.0.0"
-  },
-  "devDependencies": {
-    "@playwright/test": "^1.61.1"
+    "sharp": "^0.33.5",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
   }
 }

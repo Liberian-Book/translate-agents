@@ -1,18 +1,23 @@
+# Dependencies & OS
 **/node_modules/
 .DS_Store
-.env
-data
-dist
-draft
+.wrangler/
+*.log
 
-# asimov
-asimov/changes/**/.sessions
-asimov/.memory.db*
-asimov/memory.db*
-.agents/skills/asimov-*
-.claude/skills/asimov-*
-.claude/agents/asimov
-.claude/commands/asimov-review-start.md
-.opencode/agents/asimov
-.opencode/plugins/asimov.ts
-.code-review-graph/
+# Secrets & local credentials (NEVER commit!)
+.env
+.env.*
+!.env.example
+api_config.json
+*.key
+*.pem
+
+# Review / comment data (excluded by policy)
+**/comments.json
+**/comments.json.bak
+**/r2_comments_db.json
+
+# Temporary Phase 2 raw book workspaces (compiled output lives in bot-web/)
+/books/
+**/qa_contact_sheets_v2/
+*.traineddata

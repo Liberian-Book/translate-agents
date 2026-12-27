@@ -1,0 +1,457 @@
+{
+  "generatedAt": "2026-12-27T11:07:34.779Z",
+  "domains": {
+    "kinh-doanh": {
+      "nameVi": "Kinh doanh",
+      "sourceBooksCount": 13,
+      "uniqueTerms": 5249,
+      "polysemyTerms": 325,
+      "withNotes": 530,
+      "conflictsResolved": 270,
+      "sampleConflicts": [
+        {
+          "termEn": "due diligence",
+          "kept": "thẩm định",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "thẩm định kỹ lưỡng",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "brainstorming",
+          "kept": "động não (brainstorming)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "động não",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "design thinking",
+          "kept": "tư duy thiết kế (design thinking)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "tư duy thiết kế",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "value proposition",
+          "kept": "đề xuất giá trị",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "giá trị đề xuất",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "bootstrapping",
+          "kept": "tự huy động vốn",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "tự huy động vốn (bootstrapping)",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "breakeven point",
+          "kept": "điểm hòa vốn (breakeven point)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "điểm hòa vốn",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "value proposition",
+          "kept": "đề xuất giá trị",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "giá trị đề xuất",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "benchmarking",
+          "kept": "đối sánh",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "đối sánh (benchmarking)",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "copyright",
+          "kept": "quyền tác giả (copyright)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "quyền tác giả",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "trademark",
+          "kept": "nhãn hiệu (trademark)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "nhãn hiệu",
+          "discardedFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)"
+        },
+        {
+          "termEn": "angel investor",
+          "kept": "nhà đầu tư thiên thần (angel investor)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "nhà đầu tư thiên thần",
+          "discardedFrom": "organizational-behavior (glossary-downloads/organizational-behavior/organizational-behavior-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "brainstorming",
+          "kept": "động não (brainstorming)",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "động não",
+          "discardedFrom": "organizational-behavior (glossary-downloads/organizational-behavior/organizational-behavior-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "business model canvas",
+          "kept": "mô hình kinh doanh Canvas",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "khung mô hình kinh doanh",
+          "discardedFrom": "organizational-behavior (glossary-downloads/organizational-behavior/organizational-behavior-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "corporate entrepreneurship",
+          "kept": "khởi nghiệp trong doanh nghiệp",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "khởi nghiệp nội bộ doanh nghiệp",
+          "discardedFrom": "organizational-behavior (glossary-downloads/organizational-behavior/organizational-behavior-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "creativity",
+          "kept": "sự sáng tạo",
+          "keptFrom": "entrepreneurship (bot-preview/entrepreneurship/glossary.json)",
+          "discarded": "sáng tạo",
+          "discardedFrom": "organizational-behavior (glossary-downloads/organizational-behavior/organizational-behavior-glossary-v4.xlsx)"
+        }
+      ]
+    },
+    "khoa-hoc-tu-nhien": {
+      "nameVi": "Khoa học tự nhiên",
+      "sourceBooksCount": 4,
+      "uniqueTerms": 4932,
+      "polysemyTerms": 154,
+      "withNotes": 471,
+      "conflictsResolved": 83,
+      "sampleConflicts": [
+        {
+          "termEn": "entrainment",
+          "kept": "sự cuốn theo",
+          "keptFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)",
+          "discarded": "đồng bộ hóa nhịp",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "interference",
+          "kept": "sự giao thoa",
+          "keptFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)",
+          "discarded": "giao thoa",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "node",
+          "kept": "nút sóng",
+          "keptFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)",
+          "discarded": "nút nguyên thủy",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "stress",
+          "kept": "ứng suất",
+          "keptFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)",
+          "discarded": "căng thẳng",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "accuracy",
+          "kept": "độ chính xác",
+          "keptFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)",
+          "discarded": "độ đúng",
+          "discardedFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)"
+        },
+        {
+          "termEn": "atmosphere (atm)",
+          "kept": "atmosphere",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "atmôtphe (atm)",
+          "discardedFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)"
+        },
+        {
+          "termEn": "diffraction",
+          "kept": "sự nhiễu xạ",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "nhiễu xạ",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "diffusion",
+          "kept": "sự khuếch tán",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "khuếch tán",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "electrolyte",
+          "kept": "chất điện li",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "chất điện giải",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "equilibrium",
+          "kept": "cân bằng hóa học",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "cân bằng",
+          "discardedFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)"
+        },
+        {
+          "termEn": "manometer",
+          "kept": "áp kế",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "áp kế chất lỏng",
+          "discardedFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)"
+        },
+        {
+          "termEn": "nucleus",
+          "kept": "hạt nhân",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "nhân",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "osmosis",
+          "kept": "sự thẩm thấu",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "thẩm thấu",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        },
+        {
+          "termEn": "pascal (Pa)",
+          "kept": "pascal (Pa)",
+          "keptFrom": "university-physics-volume-1 (university-physics-volume-1/Glossary_Vật lý Đại cương Tập 1_2026-12-02.xlsx)",
+          "discarded": "pascal",
+          "discardedFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)"
+        },
+        {
+          "termEn": "period",
+          "kept": "chu kì",
+          "keptFrom": "chemistry-2e (chemistry-2e/Glossary_Hóa học_2026-12-09.xlsx)",
+          "discarded": "chu kỳ",
+          "discardedFrom": "introduction-behavioral-neuroscience (bot-preview/introduction-behavioral-neuroscience/glossary.json)"
+        }
+      ]
+    },
+    "khoa-hoc-xa-hoi": {
+      "nameVi": "Khoa học xã hội",
+      "sourceBooksCount": 7,
+      "uniqueTerms": 4970,
+      "polysemyTerms": 308,
+      "withNotes": 809,
+      "conflictsResolved": 106,
+      "sampleConflicts": [
+        {
+          "termEn": "ageism",
+          "kept": "phân biệt tuổi tác",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "sự phân biệt đối xử dựa trên tuổi tác",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "assimilation",
+          "kept": "đồng hóa",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "sự đồng hóa",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "conformity",
+          "kept": "tuân thủ",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "sự tuân thủ chuẩn mực",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "correlation",
+          "kept": "mối tương quan",
+          "keptFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)",
+          "discarded": "tương quan",
+          "discardedFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "depression",
+          "kept": "suy thoái kinh tế nghiêm trọng",
+          "keptFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)",
+          "discarded": "trầm cảm",
+          "discardedFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "discrimination",
+          "kept": "phân biệt đối xử",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "sự phân biệt đối xử",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "experiment",
+          "kept": "thí nghiệm",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "thực nghiệm",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "gender dysphoria",
+          "kept": "phiền muộn giới",
+          "keptFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)",
+          "discarded": "bức bối giới",
+          "discardedFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "homophobia",
+          "kept": "kỳ thị người đồng tính",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "sự kỳ thị người đồng tính",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "nature",
+          "kept": "yếu tố bẩm sinh",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "yếu tố di truyền",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "nurture",
+          "kept": "yếu tố nuôi dưỡng",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "yếu tố môi trường xã hội",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "population",
+          "kept": "tổng thể",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "dân số",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "racism",
+          "kept": "phân biệt chủng tộc",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "chủ nghĩa phân biệt chủng tộc",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "rationalization",
+          "kept": "sự duy lý hóa",
+          "keptFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)",
+          "discarded": "hợp lý hóa",
+          "discardedFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "sample",
+          "kept": "mẫu",
+          "keptFrom": "psychology-2e (glossary-downloads/psychology-2e/psychology-2e-glossary-v4.xlsx)",
+          "discarded": "mẫu nghiên cứu",
+          "discardedFrom": "introduction-sociology-3e (glossary-downloads/introduction-sociology-3e/introduction-sociology-3e-glossary-v4.xlsx)"
+        }
+      ]
+    },
+    "toan-hoc": {
+      "nameVi": "Toán học",
+      "sourceBooksCount": 3,
+      "uniqueTerms": 772,
+      "polysemyTerms": 27,
+      "withNotes": 65,
+      "conflictsResolved": 3,
+      "sampleConflicts": [
+        {
+          "termEn": "sampling bias",
+          "kept": "thiên lệch chọn mẫu",
+          "keptFrom": "principles-data-science (principles-data-science/Glossary_Nguyên lý Khoa học dữ liệu_2026-11-22.xlsx)",
+          "discarded": "chệch chọn mẫu",
+          "discardedFrom": "introductory-statistics-2e (glossary-downloads/introductory-statistics-2e/introductory-statistics-2e-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "centroid",
+          "kept": "trọng tâm hình học",
+          "keptFrom": "calculus-volume-1 (calculus-volume-1/Glossary_Giải tích 1_2026-11-27.xlsx)",
+          "discarded": "tâm cụm",
+          "discardedFrom": "principles-data-science (principles-data-science/Glossary_Nguyên lý Khoa học dữ liệu_2026-11-22.xlsx)"
+        },
+        {
+          "termEn": "range",
+          "kept": "tập giá trị",
+          "keptFrom": "calculus-volume-1 (calculus-volume-1/Glossary_Giải tích 1_2026-11-27.xlsx)",
+          "discarded": "khoảng biến thiên",
+          "discardedFrom": "introductory-statistics-2e (glossary-downloads/introductory-statistics-2e/introductory-statistics-2e-glossary-v4.xlsx)"
+        }
+      ]
+    },
+    "khoa-hoc-may-tinh": {
+      "nameVi": "Khoa học máy tính",
+      "sourceBooksCount": 2,
+      "uniqueTerms": 1495,
+      "polysemyTerms": 52,
+      "withNotes": 148,
+      "conflictsResolved": 2,
+      "sampleConflicts": [
+        {
+          "termEn": "cluster",
+          "kept": "cụm dữ liệu",
+          "keptFrom": "principles-data-science (principles-data-science/Glossary_Nguyên lý Khoa học dữ liệu_2026-11-22.xlsx)",
+          "discarded": "cụm máy tính",
+          "discardedFrom": "introduction-computer-science (glossary-downloads/introduction-computer-science/introduction-computer-science-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "validation",
+          "kept": "xác thực",
+          "keptFrom": "principles-data-science (principles-data-science/Glossary_Nguyên lý Khoa học dữ liệu_2026-11-22.xlsx)",
+          "discarded": "thẩm định",
+          "discardedFrom": "introduction-computer-science (glossary-downloads/introduction-computer-science/introduction-computer-science-glossary-v4.xlsx)"
+        }
+      ]
+    },
+    "nhan-van": {
+      "nameVi": "Nhân văn",
+      "sourceBooksCount": 3,
+      "uniqueTerms": 1101,
+      "polysemyTerms": 25,
+      "withNotes": 105,
+      "conflictsResolved": 6,
+      "sampleConflicts": [
+        {
+          "termEn": "Triple Alliance",
+          "kept": "Liên minh Tay ba",
+          "keptFrom": "world-history-volume-2 (bot-preview/world-history-volume-2/glossary.json)",
+          "discarded": "Liên minh Ba thành bang",
+          "discardedFrom": "world-history-volume-1 (glossary-downloads/world-history-volume-1/world-history-volume-1-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "Daoism",
+          "kept": "đạo gia",
+          "keptFrom": "introduction-philosophy (introduction-philosophy/Glossary_Nhập môn triết học_2026-12-02.xlsx)",
+          "discarded": "Đạo giáo",
+          "discardedFrom": "world-history-volume-1 (glossary-downloads/world-history-volume-1/world-history-volume-1-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "Egalitarianism",
+          "kept": "chủ nghĩa bình đẳng",
+          "keptFrom": "introduction-philosophy (introduction-philosophy/Glossary_Nhập môn triết học_2026-12-02.xlsx)",
+          "discarded": "chủ nghĩa bình quân",
+          "discardedFrom": "world-history-volume-1 (glossary-downloads/world-history-volume-1/world-history-volume-1-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "Monarchy",
+          "kept": "chế độ quân chủ",
+          "keptFrom": "introduction-philosophy (introduction-philosophy/Glossary_Nhập môn triết học_2026-12-02.xlsx)",
+          "discarded": "quân chủ",
+          "discardedFrom": "world-history-volume-1 (glossary-downloads/world-history-volume-1/world-history-volume-1-glossary-v4.xlsx)"
+        },
+        {
+          "termEn": "Realism",
+          "kept": "Thuyết duy thực",
+          "keptFrom": "introduction-philosophy (introduction-philosophy/Glossary_Nhập môn triết học_2026-12-02.xlsx)",
+          "discarded": "chủ nghĩa hiện thực",
+          "discardedFrom": "world-history-volume-2 (bot-preview/world-history-volume-2/glossary.json)"
+        },
+        {
+          "termEn": "Utilitarianism",
+          "kept": "chủ nghĩa vị lợi",
+          "keptFrom": "introduction-philosophy (introduction-philosophy/Glossary_Nhập môn triết học_2026-12-02.xlsx)",
+          "discarded": "chủ nghĩa công lợi",
+          "discardedFrom": "world-history-volume-2 (bot-preview/world-history-volume-2/glossary.json)"
+        }
+      ]
+    }
+  }
+}

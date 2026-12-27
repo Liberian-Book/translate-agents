@@ -1,47 +1,73 @@
-# AGENTS.md
-- Luôn gọi tôi là bro. 
-## Repo Reality
+# AGENTS.md — Dự án Dịch sách OpenStax BỘT (Workflow v2.1)
 
-- Trust the scripts under `agents/*/scripts` over the root `README.md`. The README describes a per-chapter pipeline, but the current executable scrape/cleanup flow still writes to `../<book>/raw`, `clean`, and `assets`; later phases operate inside `../entrepreneurship/chapter-*`.
-- This repo is effectively single-book today. Multiple automation scripts hardcode `../entrepreneurship` or OpenStax Entrepreneurship URLs: `agents/agent-analyze/scripts/term-extract.js`, `agents/agent-review/scripts/glossary-check.py`, and `agents/agent-scrape/scripts/skill-scrape.js`.
-- There is no repo-wide `test`, `lint`, `typecheck`, CI, or formatter config at the root. Verify by running the specific script you changed on a narrow input.
+- Luôn gọi tôi là bro.
 
-## High-Value Paths
+## Quy trình Chính thức (ĐỌC ĐẦU TIÊN)
 
-- Source glossary: `../entrepreneurship/glossary.csv`.
-- Canonical progress tracker for the book: `../entrepreneurship/tasks.md`.
-- Workflow intent: `workflow/master-workflow.md`.
-- Translation rules the repo already depends on: `book-reader/skills/skill-translate.md`.
+Dự án đã nâng cấp lên **Workflow v2.1 — Tự động hóa 100% (Zero Human-in-the-Loop)**. Mọi AI agent (Antigravity, Codex, Claude Code, OpenCode, Cursor) khi dịch sách mới hoặc sửa lỗi **BẮT BUỘC** đọc và tuân thủ:
 
-## Commands
+1. **Agent Skill chính thức:** [`.agents/skills/openstax-translate-v2/SKILL.md`](.agents/skills/openstax-translate-v2/SKILL.md)
+   - Quy chuẩn biên tập cứng: [`.agents/skills/openstax-translate-v2/references/editorial-standards.md`](.agents/skills/openstax-translate-v2/references/editorial-standards.md)
+   - Quy trình dịch ảnh 13 tiêu chí: [`.agents/skills/openstax-translate-v2/references/image-localization.md`](.agents/skills/openstax-translate-v2/references/image-localization.md)
+   - Audit 6 Tầng & Vá Phẫu thuật 4 Đợt: [`.agents/skills/openstax-translate-v2/references/audit-6-layers.md`](.agents/skills/openstax-translate-v2/references/audit-6-layers.md)
+   - Bộ Prompt chuẩn (Maker ≠ Checker): [`.agents/skills/openstax-translate-v2/references/prompts-kit.md`](.agents/skills/openstax-translate-v2/references/prompts-kit.md)
+2. **Master Workflow v2.1:** [`workflow/master-workflow.md`](workflow/master-workflow.md)
+3. **Kho Chân lý Máy đọc được (`standards/`):**
+   - [`standards/global-style-rules.json`](standards/global-style-rules.json) — Quy chuẩn `01`/`02`/`03`, `số + USD`, số/đơn vị, `i/y` (QĐ 1989), `Mỹ/Hoa Kỳ`, cấm `—`, mẫu Lời nói đầu đóng băng, Vùng Cấm Dịch.
+   - [`standards/system-terms.json`](standards/system-terms.json) & [`standards/system-terms.csv`](standards/system-terms.csv) — 174 thuật ngữ hệ thống OpenStax (global + 6 lĩnh vực).
+   - [`standards/domain-glossaries/`](standards/domain-glossaries/) — 6 Kho Glossary chuẩn biên dịch từ 26 cuốn đã biên tập (`kinh-doanh`, `khoa-hoc-tu-nhien`, `khoa-hoc-xa-hoi`, `toan-hoc`, `khoa-hoc-may-tinh`, `nhan-van`).
+   - [`standards/model-routing.json`](standards/model-routing.json) — Cấu hình phân tầng model & `reasoning_effort` (CẤM chạy `reasoning_effort: "none"`).
 
-- Install root JS dependency set with `bun install` at repo root. Root `package.json` is minimal and matches `bun.lock`.
-- Scrape raw OpenStax HTML: `node agents/agent-scrape/scripts/skill-scrape.js entrepreneurship <start-url>`.
-- Clean raw HTML and download assets: `node agents/agent-scrape/scripts/skill-cleanup.js entrepreneurship`.
-- Extract chapter glossary candidates: `node agents/agent-analyze/scripts/term-extract.js <chapter-number>`.
-- Prepare one HTML file for bilingual translation: `node agents/agent-translate/scripts/prep_html.js <input-html> <output-html>`.
-- Run glossary QA for one chapter or all chapters: `python3 agents/agent-review/scripts/glossary-check.py <chapter-number|all>`.
-- Start a new semantic review round for one translated file: `python3 agents/agent-review/scripts/start-review-round.py ../entrepreneurship/chapter-<N>/05-translated/<file>.html`.
-- Apply accepted review edits back into HTML: `python3 agents/agent-translate/scripts/apply-review-fixes.py <review.md> <translated.html>`.
-- Export translated HTML to DOCX (Vietnamese only): `node agents/agent-export/scripts/export-docx.js <file|chapter-number|all> [bookName]`. Output goes to `../<bookName>/docx/`.
-- Upload one local book data folder to Cloudflare R2: `node bin/cyberkbooks.js upload <bookName>`. Local `data/<bookName>/...` maps to R2 keys under `books/<bookName>/...`.
-- List remote book folders stored on R2: `node bin/cyberkbooks.js books --remote`.
+---
 
-## R2 Storage
+## Luật Cứng Không Được Vi Phạm
 
-- Required env for upload/list: `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, and either `R2_ACCOUNT_ID` or `CLOUDFLARE_ACCOUNT_ID`.
-- Normal CLI use needs R2 object read/write/list permissions. Do not require delete permission unless implementing an explicit future prune/cleanup command.
-- The guided `cyberkbooks` translate flow uploads the selected book data to R2 as its final step after local translation output is produced.
+1. **Zero-HITL nhưng Zero-Shortcut:** Không dừng hỏi con người giữa chừng, nhưng **TUYỆT ĐỐI KHÔNG** bỏ qua bước Kế thừa Kho Lĩnh vực, Pass MathML, Vision Critic Contact Sheet 100%, hay bất kỳ tầng nào trong **Audit 6 Tầng**.
+2. **Phân tầng Model (`Maker ≠ Checker`):** Bật `reasoning_effort: "high"` (hoặc model suy luận/ngôn ngữ mạnh hơn) cho Delta Glossary, Formula Subscripts, Vision Critic và Semantic Critic; bật tối thiểu `low`/`medium` cho dịch hàng loạt.
+3. **Nạp 100% thuật ngữ khớp trong chunk:** Dùng `pipeline-v2/api_translate_v2.js` (đã gỡ bỏ prompt hardcoded cũ và trần 35 thuật ngữ/chunk của `api_translate.js` cũ).
+4. **Cột tiếng Anh (`en`, `.eng.hidden`, nút EN trong `*Bilingual`) bất khả xâm phạm:** `0` byte thay đổi trên cột EN ở mọi bước dịch, chuẩn hóa MathML, hay sửa lỗi.
+5. **Cấm `replaceAll` mù theo từ khóa:** Mọi lần vá lỗi phải định vị chính xác `(Trang, Mã khối, Câu khớp duy nhất 1 lần)` trên bản chụp snapshot bất biến.
+6. **Cấm hộp trắng `#ffffff` & OCR fallback khi dịch ảnh:** Luôn dựng lại trực tiếp từ ảnh gốc EN bằng Seamless Inpainting + Vector SVG (`pipeline-v2/image_pipeline_v2.js`), khớp 100% `W×H` gốc.
+7. **Single Source of Truth xuất bản:** Mọi sách biên dịch và xuất bản thẳng vào [`bot-web/`](bot-web/) (gồm sẵn toàn bộ mã nguồn web BỘT + 26 đầu sách Giai đoạn 1, không chứa dữ liệu phản biện `comments.json`) để chạy local hoặc deploy trực tiếp lên Cloudflare Pages (`npm run deploy:bot`).
 
-## Gotchas
+---
 
-- `skill-cleanup.js` deletes everything in `../<book>/assets` before re-downloading. Do not run it casually if that shared asset folder contains work you need.
-- `skill-scrape.js` accepts a `bookName` argument for output, but its link filter is hardcoded to `https://openstax.org/books/entrepreneurship/pages/`. Reusing it for another book needs code changes.
-- `prep_html.js` is file-by-file only; there is no verified chapter-wide wrapper script.
-- `apply-review-fixes.py` does plain string replacement in the translated HTML and only succeeds when the review table's `Bản dịch hiện tại` text matches the file exactly.
-- `agents/agent-archive/scripts/build-preview.py` has a broken default `book_dir` path. If you use it, pass an explicit `../entrepreneurship` path after fixing or wrapping the script.
+## Lệnh Chuẩn Pipeline v2.1 (Chạy độc lập ngay trong thư mục repo)
 
-## Working Conventions
+```bash
+# 0. Cài đặt phụ thuộc & cấu hình API (lần đầu clone)
+npm install
+cp .env.example .env   # điền OPENAI_API_KEY và OPENAI_BASE_URL
 
-- Preserve the repo's append-only review history: semantic review files are round-based in `06-reviews`, created via `start-review-round.py` rather than overwritten.
-- For translation edits, keep `eng hidden` blocks untouched and only change `vn visible` content while preserving inline tags and IDs, per `book-reader/skills/skill-translate.md`.
+# Bước 0: Khởi tạo Hồ sơ Quy chuẩn sách mới từ URL OpenStax
+node pipeline-v2/init_book_v2.js --url https://openstax.org/books/<slug>/pages/preface --title-en "<EN>" --title-vi "<VI>" --domains <fieldSlug>
+
+# Bước 1: Cào 100% trang & ảnh từ URL OpenStax duy nhất -> 01-raw / 02-clean / 04-prep + Pre-flight Audit
+node pipeline-v2/scrape_openstax_v2.js --url https://openstax.org/books/<slug>/pages/preface --concurrency 12
+
+# Bước 2: Kế thừa cứng Kho Lĩnh vực + tách riêng Delta mới & Audit/Merge Glossary
+node pipeline-v2/glossary_v2.js --extract --book <slug>
+node pipeline-v2/glossary_v2.js --merge   --book <slug>
+node pipeline-v2/glossary_v2.js --audit   --book <slug>
+
+# Bước 4A: Dịch toàn bộ văn bản song ngữ v2 (100% Glossary khớp + Ghi chú đa nghĩa + tự nối tiếp resume)
+node pipeline-v2/api_translate_v2.js --book <slug> --all --concurrency 3
+
+# Bước 5: Kiểm kê 100% ảnh, xuất Contact Sheets EN|VI & kiểm định W×H
+node pipeline-v2/image_pipeline_v2.js --inventory      --book <slug>
+node pipeline-v2/image_pipeline_v2.js --contact-sheets --book <slug>
+node pipeline-v2/image_pipeline_v2.js --verify         --book <slug>
+
+# Bước 6: Build BỘT Clean JSON thẳng vào bot-web/ (tự cập nhật books.json, bảo toàn 26 sách cũ, không xuất comments)
+node pipeline-v2/build_bot_v2.js --book <slug>
+
+# Bước 4B: Việt hóa Công thức MathML & định dạng số/USD trên BỘT JSON (chỉ vế VI, 0 byte chạm EN)
+node pipeline-v2/localize_mathml_v2.js --book <slug> --apply
+
+# Bước 7: Chạy Hệ thống Audit 6 Tầng Toàn diện trên bot-web/ + Chrome thật (bắt buộc PASS)
+node pipeline-v2/audit_book_v2.js --book <slug> --chrome --strict
+
+# Bước 8: Chạy thử web BỘT cục bộ hoặc Deploy Cloudflare Pages
+npx wrangler pages dev bot-web
+npm run deploy:bot
+```

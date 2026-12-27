@@ -1,0 +1,143 @@
+{
+  "version": "2.1.0",
+  "mode": "ZERO_HITL_AUTONOMOUS",
+  "generatedAt": "2026-12-27T11:07:34.882Z",
+  "bookNaming": {
+    "ruleSource": "01 – Đổi tên sách trên trang chủ.xlsx",
+    "generalCasing": "Sentence case: chỉ viết hoa chữ cái đầu nhan đề và tên riêng.",
+    "prefixSubjectCapitalization": {
+      "prefixes": [
+        "Nhập môn ",
+        "Nguyên lý "
+      ],
+      "rule": "Viết hoa chữ cái đầu tiên của cụm tên ngành đứng ngay sau \"Nhập môn\" hoặc \"Nguyên lý\" (vd: \"Nhập môn Khoa học máy tính\", \"Nguyên lý Kế toán tài chính\", \"Nguyên lý Marketing\")."
+    },
+    "editionFormat": "(Ấn bản N) — cấm \"(2e)\", \"(3e)\", \"(Tái bản lần thứ 2)\".",
+    "volumeFormat": "(Tập N) — đặt trong ngoặc đơn, viết hoa \"Tập\"."
+  },
+  "openstaxCategories": [
+    {
+      "field": "Kinh doanh",
+      "fieldSlug": "kinh-doanh",
+      "openstax": "Business"
+    },
+    {
+      "field": "Khoa học xã hội",
+      "fieldSlug": "khoa-hoc-xa-hoi",
+      "openstax": "Social Sciences"
+    },
+    {
+      "field": "Toán học",
+      "fieldSlug": "toan-hoc",
+      "openstax": "Math"
+    },
+    {
+      "field": "Khoa học máy tính",
+      "fieldSlug": "khoa-hoc-may-tinh",
+      "openstax": "Computer Science"
+    },
+    {
+      "field": "Khoa học tự nhiên",
+      "fieldSlug": "khoa-hoc-tu-nhien",
+      "openstax": "Science"
+    },
+    {
+      "field": "Nhân văn",
+      "fieldSlug": "nhan-van",
+      "openstax": "Humanities"
+    }
+  ],
+  "threeRegionStructure": {
+    "ruleSource": "03 – Sửa nội dung trong sách_ Đầu sách, Chương, Cuối sách.xlsx",
+    "frontMatter": {
+      "firstTocTitle": "Lời nói đầu",
+      "artAttributionHeading": "Ghi công hình ảnh",
+      "prefaceTemplates": {
+        "welcomePattern": "Chào mừng bạn đến với {titleVi}, một học liệu của OpenStax. Giáo trình này được biên soạn nhằm mở rộng khả năng tiếp cận của sinh viên đối với các tài liệu học tập chất lượng cao, đồng thời duy trì những chuẩn mực học thuật cao nhất.",
+        "aboutOpenStaxShort": "OpenStax trực thuộc Đại học Rice, một tổ chức từ thiện phi lợi nhuận theo điều khoản 501(c)(3). Sứ mệnh của chúng tôi là giúp mọi người đều có thể tiếp cận một nền giáo dục xuất sắc. Thông qua quan hệ hợp tác với các tổ chức thiện nguyện và liên minh với các đơn vị cung cấp tài nguyên giáo dục khác, chúng tôi đang tháo gỡ những rào cản phổ biến nhất đối với việc học tập. Chúng tôi tin rằng mọi người đều nên và đều có thể tiếp cận tri thức.",
+        "aboutOpenStaxLong30": "OpenStax trực thuộc Đại học Rice, một tổ chức từ thiện phi lợi nhuận theo điều khoản 501(c)(3). Sứ mệnh của chúng tôi là giúp mọi người đều có thể tiếp cận một nền giáo dục xuất sắc. Giáo trình đại học cấp phép mở đầu tiên của chúng tôi được xuất bản năm 2012; kể từ đó, thư viện của chúng tôi đã phát triển lên hơn 30 đầu sách dành cho các khóa học đại học và chương trình AP®, được hàng trăm nghìn sinh viên sử dụng. OpenStax Tutor — công cụ học tập cá nhân hóa với chi phí thấp của chúng tôi — đang được sử dụng trong các khóa học đại học trên khắp cả nước. Thông qua quan hệ hợp tác với các quỹ từ thiện và liên minh với các tổ chức cung cấp tài nguyên giáo dục khác, OpenStax đang tháo gỡ những rào cản phổ biến nhất đối với việc học tập, đồng thời trao quyền để sinh viên và giảng viên cùng thành công.",
+        "aboutOpenStaxLong25": "OpenStax trực thuộc Đại học Rice, một tổ chức từ thiện phi lợi nhuận theo điều khoản 501(c)(3). Sứ mệnh của chúng tôi là giúp mọi người đều có thể tiếp cận một nền giáo dục xuất sắc. Giáo trình đại học cấp phép mở đầu tiên của chúng tôi được xuất bản năm 2012; kể từ đó, thư viện của chúng tôi đã phát triển lên hơn 25 đầu sách dành cho các khóa học đại học và chương trình AP®, được hàng trăm nghìn sinh viên sử dụng. OpenStax Tutor — công cụ học tập cá nhân hóa với chi phí thấp của chúng tôi — đang được sử dụng trong các khóa học đại học trên khắp cả nước. Thông qua quan hệ hợp tác với các quỹ từ thiện và liên minh với các tổ chức cung cấp tài nguyên giáo dục khác, OpenStax đang tháo gỡ những rào cản phổ biến nhất đối với việc học tập, đồng thời trao quyền để sinh viên và giảng viên cùng thành công."
+      }
+    },
+    "chapters": {
+      "introPageTitle": "Giới thiệu",
+      "chapterOutlineBoxTitle": "Đề cương chương",
+      "unitIntroTitle": "Giới thiệu phần",
+      "learningObjectivesLeadIn": "Đến cuối phần này, bạn sẽ có thể:",
+      "chapterTitleRules": "Sentence case; bỏ \"Chương N:\" ở đầu tên chương; không dùng ký tự \"&\"; khớp 100% giữa toc.json, đầu trang, Đề cương chương, Tóm tắt chương và dẫn chiếu chéo."
+    },
+    "backMatter": {
+      "appendixGroupTitle": "Phụ lục",
+      "appendixPageFormat": "Phụ lục {letter}: {titleVi}",
+      "answerKeyGroupTitle": "Đáp án",
+      "answerKeyChildFormat": "Chương {N}",
+      "referencesTitle": "Tài liệu tham khảo",
+      "indexPolicy": "KHÔNG dịch Chỉ mục (Index) theo quy định dự án."
+    }
+  },
+  "currency": {
+    "lockedFormat": "NUMBER_PLUS_USD",
+    "rule": "Luôn ghi \"số + USD\" (vd: \"100 USD\", \"27.000 USD\", \"892,50 USD\") đồng bộ trên thân văn, bảng biểu, MathML và hình ảnh. Không để sót ký hiệu \"$\" ở phía tiếng Việt. Chỉ giữ \"đô la\" khi chỉ tên đồng tiền nói chung (\"đô la Mỹ lên giá\", \"một đô la hôm nay\")."
+  },
+  "numbersAndUnits": {
+    "decimalSeparator": ",",
+    "thousandsSeparator": ".",
+    "thousandsMinDigits": 4,
+    "thousandsExceptions": "Không chèn dấu chấm cho năm (2026), mã số, số điều luật, số hiệu hình/bảng/chương.",
+    "coordinateSeparatorWhenDecimal": ";",
+    "percentFormat": "Viết liền không khoảng trắng: 15%, 36,4%.",
+    "unitSpacing": "Cách số đúng 1 khoảng trắng: 50 kg, 30,0 °C, 1 m, 1 lít (cấm \"50-kg\", \"độ °C\", \"kgm\", cấm đổi \"mL\" thành \"ML\").",
+    "unitCasing": "Tên đơn vị tiếng Việt viết thường theo Nghị định 86/2012/NĐ-CP (kelvin, joule, pascal, newton, watt, hertz, dalton).",
+    "imperialUnitsPolicy": "Giữ nguyên con số hệ đo Anh để không sai đáp án bài tập; chỉ dịch tên đơn vị (dặm, pound, gallon, dặm/giờ, bỏ dấu chấm sau \"in\").",
+    "centuries": "Luôn viết bằng chữ số La Mã: thế kỷ XVIII (cấm \"thế kỷ 18\", \"thế kỷ thứ 18\").",
+    "dates": "Định dạng Việt Nam: ngày/tháng/năm (không để MM/DD/YYYY trong bảng/văn bản).",
+    "eras": "BCE → TCN, CE → CN, c./circa → k./khoảng."
+  },
+  "languageAndStyle": {
+    "forbidEmDash": true,
+    "emDashRule": "TUYỆT ĐỐI KHÔNG dùng dấu gạch ngang dài (—) trong thân văn tiếng Việt. Thay bằng dấu phẩy, hai chấm, ngoặc đơn, hoặc tách câu.",
+    "orthographyIY": {
+      "standard": "QĐ 1989/QĐ-BGDĐT",
+      "rule": "Thống nhất viết \"i\" sau phụ âm đầu (kì, kĩ, lí, mĩ, tỉ: chu kì, kì đầu, kĩ thuật, vật lí, sinh lí, tỉ lệ, ti thể, kí sinh, phân li, cách li), trừ tên riêng (Hoa Kỳ, Mỹ). Tuyệt đối không dùng lẫn i/y trong cùng cuốn."
+    },
+    "usNaming": {
+      "hoaKy": "Tên cơ quan nhà nước, luật pháp, thể chế, hiến pháp, văn kiện nhà nước, số liệu thống kê vĩ mô quốc gia, tên đầy đủ \"Hợp chúng quốc Hoa Kỳ\".",
+      "my": "Mặc định cho con người, doanh nghiệp, thị trường, văn hóa, địa danh, \"đô la Mỹ\"."
+    },
+    "pronouns": "Xưng hô nhất quán \"bạn\" (you) và \"chúng ta\" (we); dùng \"chúng tôi\" khi tác giả tự nói về nhóm biên soạn.",
+    "antiAIese": {
+      "maxRecommendedSentenceWords": 55,
+      "forbidMergingMultipleSentences": true,
+      "preserveModality": [
+        "may",
+        "might",
+        "perhaps",
+        "potentially",
+        "some",
+        "often",
+        "typically"
+      ],
+      "bannedFillerClichés": [
+        "bài toán",
+        "bệ phóng",
+        "lăng kính",
+        "tay chơi lớn",
+        "ngọn hải đăng"
+      ]
+    },
+    "capitalization": {
+      "headingsAndLabels": "Sentence case — cấm Title Case kiểu tiếng Anh; cấm mở ngoặc tiếng Anh thừa \"(English)\" trong tiêu đề/ToC.",
+      "midSentence": "Viết thường toàn bộ thuật ngữ và danh từ chung giữa câu; chỉ viết hoa tên riêng.",
+      "keyTermsDefinitions": "Viết hoa chữ cái đầu định nghĩa, không dấu chấm cuối (nhất quán toàn sách)."
+    }
+  },
+  "doNotTranslateZones": [
+    "Tên công ty, doanh nghiệp nước ngoài (giữ nguyên tiếng Anh, KHÔNG tự thêm \"Công ty\" hay \"Công ty cổ phần\" phía trước).",
+    "Toàn bộ mục Tài liệu tham khảo (References) và Ghi chú cuối chương (Endnotes): giữ nguyên tên tác giả, bài báo, sách, tạp chí, nhà xuất bản.",
+    "Mã nguồn (code, pre), tên biến, hàm lập trình, tên hàm/menu Excel, lệnh R/Python/SQL.",
+    "Đường dẫn URL (giữ nguyên 100% ký tự và hoa/thường).",
+    "Danh pháp khoa học hai phần Latin in nghiêng (Homo sapiens, Escherichia coli...).",
+    "Ký hiệu SI, ký hiệu toán học/hóa học chuẩn quốc tế (sin, cos, lim, mol, pH, DNA, RNA, ATP, H2O, CO2...)."
+  ],
+  "imageStandardCriteria": 13
+}

@@ -1,0 +1,1051 @@
+{
+  "version": "2.1.0",
+  "generatedAt": "2026-12-27T11:07:34.844Z",
+  "totalTerms": 174,
+  "terms": [
+    {
+      "en": "(credit a: ...; credit b: ...)",
+      "vi": "(nguồn ảnh a: ...; nguồn ảnh b: ...)",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "(Source:",
+      "vi": "(Nguồn:",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "About OpenStax",
+      "vi": "Về OpenStax",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "About OpenStax Resources",
+      "vi": "Về các tài nguyên của OpenStax",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "About the Author",
+      "vi": "Về tác giả",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "About the Authors",
+      "vi": "Về các tác giả",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Academic Integrity",
+      "vi": "Liêm chính học thuật",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Accessibility Statement",
+      "vi": "Tuyên bố về khả năng tiếp cận",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "adapted from",
+      "vi": "phỏng theo (hoặc được phỏng theo)",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Additional Problems",
+      "vi": "Bài tập bổ sung",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Additional Resources",
+      "vi": "Tài nguyên bổ sung",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "also known as (hoặc a.k.a)",
+      "vi": "hay còn gọi là",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Analysis",
+      "vi": "Phân tích",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Animations",
+      "vi": "Hoạt ảnh",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Answer Key",
+      "vi": "Đáp án",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Answer:",
+      "vi": "Đáp án:",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Answers to Questions in the Book",
+      "vi": "Đáp án cho các câu hỏi trong sách",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Answers to Selected Exercises",
+      "vi": "Đáp án các bài tập chọn lọc",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Appendix",
+      "vi": "Phụ lục",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Art Attribution",
+      "vi": "Ghi công hình ảnh",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Art Connection",
+      "vi": "Kết nối nghệ thuật",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Assessment Questions",
+      "vi": "Câu hỏi đánh giá",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Assessments",
+      "vi": "Bài đánh giá",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Attribution",
+      "vi": "Ghi công",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Attribution:",
+      "vi": "Ghi công:",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Bring It Home",
+      "vi": "Bài học thực tiễn",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "By the end of this section, you will be able to do the following:",
+      "vi": "Đến cuối phần này, bạn sẽ có thể:",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "By the end of this section, you will be able to:",
+      "vi": "Đến cuối phần này, bạn sẽ có thể:",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Career Connection",
+      "vi": "Kết nối nghề nghiệp",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Challenge Problems",
+      "vi": "Bài tập nâng cao",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Changes to the Second Edition",
+      "vi": "Những thay đổi ở phiên bản thứ hai",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Chapter",
+      "vi": "Chương",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Chapter Objectives",
+      "vi": "Mục tiêu chương",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Chapter Outline",
+      "vi": "Đề cương chương",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Chapter Review Questions",
+      "vi": "Câu hỏi ôn tập chương",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Clear It Up",
+      "vi": "Làm rõ vấn đề",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Community Hubs",
+      "vi": "Trung tâm cộng đồng",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Concept Check",
+      "vi": "Kiểm tra khái niệm",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Conceptual Questions",
+      "vi": "Câu hỏi khái niệm",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Connect the Concepts",
+      "vi": "Kết nối các khái niệm",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Contributing Authors",
+      "vi": "Các tác giả đóng góp",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Coverage and Scope",
+      "vi": "Phạm vi và nội dung bao quát",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Creative Commons License",
+      "vi": "Giấy phép Creative Commons",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "credit \"left\": / credit \"right\": / credit \"center\":",
+      "vi": "nguồn ảnh \"trái\": / nguồn ảnh \"phải\": / nguồn ảnh \"giữa\":",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "credit:",
+      "vi": "nguồn ảnh:",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Critical Thinking Case",
+      "vi": "Tình huống tư duy phản biện",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Critical Thinking Exercises",
+      "vi": "Bài tập tư duy phản biện",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Critical Thinking Questions",
+      "vi": "Câu hỏi tư duy phản biện",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Customization",
+      "vi": "Tùy chỉnh",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Data from",
+      "vi": "Dữ liệu từ",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Dig Deeper",
+      "vi": "Tìm hiểu sâu hơn",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Disclaimers",
+      "vi": "Tuyên bố miễn trừ trách nhiệm",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Endnotes",
+      "vi": "Ghi chú cuối chương",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Errata",
+      "vi": "Đính chính",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Everyday Connection",
+      "vi": "Kết nối thực tế",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Evolution Connection",
+      "vi": "Kết nối tiến hóa",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Example",
+      "vi": "Ví dụ",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Exercises",
+      "vi": "Bài tập thực hành",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Exhibit",
+      "vi": "Hình",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Exploring Managerial Careers",
+      "vi": "Khám phá nghề nghiệp quản lý",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Features",
+      "vi": "Các tính năng đặc biệt",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Figure",
+      "vi": "Hình",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Footnotes",
+      "vi": "Chú thích cuối trang",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Format",
+      "vi": "Định dạng (phát hành)",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Further Reading",
+      "vi": "Tài liệu đọc thêm",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Further Research",
+      "vi": "Nghiên cứu thêm",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Getting Started Guides",
+      "vi": "Hướng dẫn bắt đầu",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Glossary",
+      "vi": "Bảng chú giải thuật ngữ",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Index",
+      "vi": "Chỉ mục",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Interactive",
+      "vi": "Tương tác",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Interactive Exercises",
+      "vi": "Bài tập tương tác",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Introduction",
+      "vi": "Giới thiệu",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Key Concepts",
+      "vi": "Khái niệm cốt lõi",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Key Concepts and Summary",
+      "vi": "Khái niệm cốt lõi và tóm tắt",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Key Equations",
+      "vi": "Công thức chính",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Key Terms",
+      "vi": "Thuật ngữ chính",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Knowledge Check",
+      "vi": "Kiểm tra kiến thức",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Learning Objectives",
+      "vi": "Mục tiêu học tập",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Learning Outcomes",
+      "vi": "Kết quả học tập",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Licensing",
+      "vi": "Cấp phép",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Link It Up",
+      "vi": "Kết nối kiến thức",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Link to Learning",
+      "vi": "Liên kết tới việc học",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "modification of work by",
+      "vi": "chỉnh sửa từ tác phẩm của",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Multiple Choice",
+      "vi": "Trắc nghiệm",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Notable Rerearchers",
+      "vi": "Các nhà nghiên cứu tiêu biểu",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Note:",
+      "vi": "Lưu ý:",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Pedagogical Foundation",
+      "vi": "Cơ sở sư phạm",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Personal Application Questions",
+      "vi": "Câu hỏi ứng dụng cá nhân",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Philanthropic Support",
+      "vi": "Hỗ trợ từ nhà tài trợ",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Practice Exercises",
+      "vi": "Bài tập thực hành",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Preface",
+      "vi": "Lời nói đầu",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Privacy Policy",
+      "vi": "Chính sách bảo mật",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Problems",
+      "vi": "Bài tập",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Public Domain",
+      "vi": "Phạm vi công cộng",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "References",
+      "vi": "Tài liệu tham khảo",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Review Exercises",
+      "vi": "Bài tập ôn tập",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Review Questions",
+      "vi": "Câu hỏi ôn tập",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Reviewers",
+      "vi": "Đội ngũ phản biện",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Section",
+      "vi": "Mục",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Section Quiz",
+      "vi": "Trắc nghiệm theo mục",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Section Summary",
+      "vi": "Tóm tắt mục",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Self-Check Exercises",
+      "vi": "Bài tập tự kiểm tra",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Self-Check Questions",
+      "vi": "Câu hỏi tự kiểm tra",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Senior Contributing Authors",
+      "vi": "Các tác giả đóng góp chính",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Short Answer",
+      "vi": "Trả lời ngắn",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Significance",
+      "vi": "Ý nghĩa",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Solution",
+      "vi": "Lời giải",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Solution Guide",
+      "vi": "Hướng dẫn giải",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Solutions",
+      "vi": "Đáp án",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Source:",
+      "vi": "Nguồn:",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Strategy",
+      "vi": "Chiến lược",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Student and Instructor Resources",
+      "vi": "Tài nguyên dành cho sinh viên và giảng viên",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Summary",
+      "vi": "Tóm tắt chương",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Summary of Learning Outcomes",
+      "vi": "Tóm tắt kết quả học tập",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Table",
+      "vi": "Bảng",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Table of Contents",
+      "vi": "Mục lục",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Technology Partners",
+      "vi": "Đối tác công nghệ",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Terms of Use",
+      "vi": "Điều khoản sử dụng",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Test Bank",
+      "vi": "Ngân hàng đề thi",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Trademarks",
+      "vi": "Nhãn hiệu",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Transition Guide",
+      "vi": "Hướng dẫn chuyển đổi",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "True or False?",
+      "vi": "Đúng hay sai?",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Type",
+      "vi": "Loại / Phân loại",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Unit Introduction",
+      "vi": "Giới thiệu phần",
+      "scope": "global",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "What Do You Think?",
+      "vi": "Góc nhìn của bạn",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Work It Out",
+      "vi": "Thực hành",
+      "scope": "global",
+      "source": "Các thuật ngữ hệ thống.csv"
+    },
+    {
+      "en": "Data Projects",
+      "vi": "Dự án dữ liệu thực hành",
+      "scope": "khoa-hoc-may-tinh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Labs",
+      "vi": "Thực hành phòng lab",
+      "scope": "khoa-hoc-may-tinh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Check Your Learning",
+      "vi": "Kiểm tra việc học",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Check Your Understanding",
+      "vi": "Kiểm tra mức độ hiểu bài",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Chemistry in Everyday Life",
+      "vi": "Hóa học trong đời sống hằng ngày",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "How Sciences Interconnect",
+      "vi": "Sự kết nối liên ngành khoa học",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Portrait of a Chemist",
+      "vi": "Chân dung nhà hóa học",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Problem-Solving Strategy",
+      "vi": "Chiến lược giải bài tập",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Scientific Method Connection",
+      "vi": "Kết nối phương pháp khoa học",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Visual Connection",
+      "vi": "Kết nối trực quan",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Visual Connection Questions",
+      "vi": "Câu hỏi kết nối trực quan",
+      "scope": "khoa-hoc-tu-nhien",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Cases from the Real World",
+      "vi": "Tình huống thực tế",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Catching the Entrepreneurial Spirit",
+      "vi": "Nắm bắt tinh thần khởi nghiệp",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Concepts In Practice",
+      "vi": "Khái niệm trong thực tiễn",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Continuing Application",
+      "vi": "Ứng dụng xuyên suốt",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Ethics Across Time and Cultures",
+      "vi": "Đạo đức qua các thời đại và văn hóa",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Ethics in Practice",
+      "vi": "Đạo đức trong thực tiễn",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Exercise Set A",
+      "vi": "Tập bài tập A",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Exercise Set B",
+      "vi": "Tập bài tập B",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "IFRS Connection",
+      "vi": "Kết nối IFRS",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Management Skills Application Exercises",
+      "vi": "Bài tập vận dụng kỹ năng quản trị",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Managerial Decision Exercises",
+      "vi": "Bài tập ra quyết định quản trị",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Managerial Leadership",
+      "vi": "Năng lực lãnh đạo quản trị",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Managing Change",
+      "vi": "Quản trị sự thay đổi",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Problem Set A",
+      "vi": "Tập bài toán tổng hợp A",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Problem Set B",
+      "vi": "Tập bài toán tổng hợp B",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Sustainability and Responsible Management",
+      "vi": "Phát triển bền vững và quản trị có trách nhiệm",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Think It Through",
+      "vi": "Suy ngẫm",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Thought Provokers",
+      "vi": "Tình huống gợi mở tư duy",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Video Activity",
+      "vi": "Hoạt động video",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "What Would You Do?",
+      "vi": "Bạn sẽ làm gì?",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Why It Matters",
+      "vi": "Ý nghĩa thực tiễn",
+      "scope": "kinh-doanh",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Connections",
+      "vi": "Kết nối",
+      "scope": "nhan-van",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Read Like a Philosopher",
+      "vi": "Đọc như một nhà triết học",
+      "scope": "nhan-van",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Think Like a Philosopher",
+      "vi": "Tư duy như một nhà triết học",
+      "scope": "nhan-van",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Write Like a Philosopher",
+      "vi": "Viết như một nhà triết học",
+      "scope": "nhan-van",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Bringing It Together",
+      "vi": "Tổng hợp kiến thức",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Chapter Review",
+      "vi": "Ôn tập chương",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Checkpoint",
+      "vi": "Kiểm tra nhanh",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Definition",
+      "vi": "Định nghĩa",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Formula Review",
+      "vi": "Ôn tập công thức",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Homework",
+      "vi": "Bài tập về nhà",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Lab",
+      "vi": "Thực hành phòng lab",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Practice",
+      "vi": "Thực hành",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Proof",
+      "vi": "Chứng minh",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Rule",
+      "vi": "Quy tắc",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Student Project",
+      "vi": "Dự án sinh viên",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    },
+    {
+      "en": "Theorem",
+      "vi": "Định lý",
+      "scope": "toan-hoc",
+      "source": "Phase 1 Editor Consolidated (v2.1)"
+    }
+  ]
+}

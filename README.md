@@ -1,130 +1,90 @@
-# Dự Án Bột
+# Dự Án BỘT — Hệ thống Dịch Giáo trình OpenStax Tự động (v2.1)
 
-## 1. Giới thiệu
+Hệ thống mã nguồn mở đóng gói trọn bộ **tri thức biên tập, kho thuật ngữ chuẩn hóa theo 6 lĩnh vực, quy trình dịch văn bản – MathML – hình ảnh và bộ kiểm toán 6 tầng** để chuyển ngữ giáo trình đại học [OpenStax](https://openstax.org) sang tiếng Việt với chất lượng học thuật đồng đều, **không cần con người can thiệp giữa chừng (Zero-HITL)**.
 
-Đây là một dự án phi lợi nhuận mang tên **Bột**. Mục đích của dự án là dịch các tài liệu, sách giáo khoa từ OpenStax (nguồn tài nguyên học liệu mở, miễn phí và hợp pháp) sang tiếng Việt nhằm đảm bảo công bằng và mở rộng cơ hội giáo dục cho mọi người.
-
-Cuốn sách khởi điểm của dự án: **[Entrepreneurship](https://openstax.org/books/entrepreneurship/pages/1-2-entrepreneurial-vision-and-goals)**
-
-## 2. Nguyên tắc cốt lõi
-
-- **Bảo toàn dữ liệu (Data Versioning)**: Mỗi một bước trong pipeline đều phải lưu lại kết quả ở một thư mục riêng biệt. Tuyệt đối không ghi đè dữ liệu của bước trước đó để có thể dễ dàng debug và tái sử dụng.
-
-## 3. Kiến trúc Pipeline
-
-```text
-[ Scrape ] ---> [ Cleanup ] ---> [ Analysis ] ---> [ Translate ] ---> [ Review ] ---> [ Static HTML ] ---> [ Site Build ] ---> [ R2/Pages Deploy ]
-```
-
-Các giai đoạn chi tiết:
-
-### Bước 1: Scrape (`skill-scrape`)
-
-- **Nhiệm vụ**: Thu thập toàn bộ file HTML gốc (bao gồm mọi thẻ rác, JS, CSS) từ trang OpenStax.
-- **Dữ liệu đầu ra**: Lưu tại `../{book}/chapter-{N}/01-raw/`
-
-### Bước 2: Cleanup (`skill-cleanup`)
-
-- **Nhiệm vụ**: Làm sạch file HTML khổng lồ, loại bỏ head, menu, footer, JS, CSS. Chỉ giữ lại phần lõi nội dung (văn bản sách, hình ảnh).
-- **Dữ liệu đầu ra**: Lưu tại `../{book}/chapter-{N}/02-clean/`
-
-### Bước 3: Analysis
-
-- **Nhiệm vụ**: Phân tích HTML đã làm sạch, đánh giá rủi ro văn hóa, thuật ngữ, cấu trúc câu cho từng chương.
-- **Dữ liệu đầu ra**: Lưu tại `../{book}/chapter-{N}/03-analyzed/` (Markdown báo cáo).
-
-### Bước 4: Translate
-
-- **Nhiệm vụ**: LLM dịch HTML song ngữ dựa trên `glossary.csv` và báo cáo Analysis.
-- **Dữ liệu trung gian**: `../{book}/chapter-{N}/04-prep/` (HTML sau khi nhân đôi cấu trúc song ngữ, chờ dịch)
-- **Dữ liệu đầu ra**: Lưu tại `../{book}/chapter-{N}/05-translated/`
-
-### Bước 5: Review
-
-- **Nhiệm vụ**: Hiệu đính, so sánh chéo bản dịch với bản gốc, đảm bảo thuật ngữ đồng nhất.
-- **Dữ liệu đầu ra**: Lưu tại `../{book}/chapter-{N}/06-reviews/`
-
-### Bước 6: Archive
-
-- **Nhiệm vụ**: Ghép các chunk lại thành file hoàn chỉnh (HTML/PDF/EPUB) và lưu trữ xuất bản.
-- **Dữ liệu đầu ra**: Lưu tại `../{book}/chapter-{N}/07-archive/`
-
-### Bước 7: R2 Upload
-
-- **Nhiệm vụ**: Tải thư mục dữ liệu sách cục bộ lên Cloudflare R2 để không phụ thuộc vào một máy local.
-- **Mapping**: `data/{book}/...` được lưu thành object keys dưới `books/{book}/...` trên R2.
-- **CLI thủ công**: `node bin/cyberkbooks.js upload <book>`
-- **Xem sách trên R2**: `node bin/cyberkbooks.js books --remote`
-- **Quyền R2 cần thiết**: Object read/write/list. Không cần delete permission cho luồng upload bình thường.
-
-### Build static book và website
-
-- **Book data source**: `data/{book}/` chứa dữ liệu nguồn và artifact dịch thuật từ scrape, cleanup, prep, translate, review, glossary và assets.
-- **Website-ready book pages**: HTML tĩnh được build vào `apps/web-site/books/{book}/`. Chạy `npm run build:book` để build toàn bộ sách trong `data/`, hoặc `npm run build:book -- data/{book}` để build một sách. Đây là nội dung website generated có chủ đích trong source folder của website.
-- **Homepage manifest**: `npm run build:site` generate `apps/web-site/books.json` bằng cách scan các thư mục sách generated dưới `apps/web-site/books/{book}/`; homepage đọc `/books.json` để lấy URL sách. D1/API catalog có thể thay thế manifest này sau.
-- **Deploy artifact**: `npm run build:site` copy shell `apps/web-site/` vào `dist/site/`, copy mỗi `apps/web-site/books/{book}/` vào `dist/site/{book}/`, và chỉ loại trừ junk/dev/build như `node_modules`, `.wrangler`, `.git`, `dist`.
-- **Cloudflare Pages**: `npm run deploy` build `dist/site` rồi publish chính thư mục `dist/site/`. `dist/site/` là artifact deploy dùng một lần, có thể xóa và build lại.
-- **Legacy cleanup**: `data/{book}/.html/` là output generated cũ. Nếu cần dọn migration, chỉ xóa đúng thư mục `.html/` này, không xóa dữ liệu nguồn trong `data/{book}/`.
-
-## R2 Environment
-
-Thiết lập các biến môi trường sau trước khi upload hoặc list R2:
-
-```bash
-R2_ACCESS_KEY_ID=...
-R2_SECRET_ACCESS_KEY=...
-R2_BUCKET=...
-R2_ACCOUNT_ID=...
-```
-
-Có thể dùng `CLOUDFLARE_ACCOUNT_ID` thay cho `R2_ACCOUNT_ID`. Endpoint R2 được suy ra tự động theo dạng `https://<account-id>.r2.cloudflarestorage.com`.
-
-## 4. Cấu trúc thư mục
-
-Thư mục dữ liệu sách nằm trong `data/{book}/` (ví dụ: `data/entrepreneurship` hoặc `data/statistics`):
-
-```text
-data/{book}/                       # vd: data/entrepreneurship
-├── glossary.csv                   # 📌 Bảng thuật ngữ — single source of truth (toàn sách)
-├── tasks.md                       # Quản lý tiến độ toàn sách
-├── css/                           # 🎨 CSS dùng chung cho mọi chapter (single file)
-│   └── style.css
-├── _book-level/                   # Preface, Index, Appendix (không thuộc chapter nào)
-│
-└── chapter-{N}/                   # vd: chapter-1 ... chapter-13
-    ├── 01-raw/                    # HTML gốc từ OpenStax
-    ├── 02-clean/                  # HTML đã làm sạch (loại thẻ rác)
-    ├── 03-analyzed/               # Báo cáo phân tích rủi ro dịch thuật
-    ├── 04-prep/                   # HTML đã nhân đôi cấu trúc song ngữ (chờ dịch)
-    ├── 05-translated/             # HTML song ngữ đã dịch (eng hidden / vn visible)
-    ├── 06-reviews/                # Báo cáo QA / review
-    ├── 07-archive/                # Sản phẩm cuối cùng
-    │   ├── bilingual/             # Bản song ngữ
-    │   └── vn-only/               # Bản tiếng Việt thuần
-    └── assets/                    # Hình ảnh của chapter (webp)
-```
-
-Website và deploy output:
-
-```text
-apps/web-site/
-├── index.html                     # Homepage đọc /books.json
-├── books.json                     # Manifest generated từ apps/web-site/books/{book}/
-├── assets/                        # Static assets chung của website
-├── functions/                     # Cloudflare Pages Functions
-└── books/
-    └── {book}/                    # Website-ready generated book pages
-        ├── index.html
-        └── book-reader/
-
-dist/site/                         # Disposable deploy artifact copied from apps/web-site/
-├── index.html
-├── books.json
-└── {book}/
-```
-
-- `/agents/`: Nơi chứa mã nguồn các Agent và các **Skills** (như `skill-scrape`, `skill-cleanup`).
-- `/tools/`: Các script tiện ích (build, convert...).
+> **Bất kỳ ai hoặc AI Agent nào clone repo này** đều có đầy đủ:
+> 1. **100% mã nguồn & dữ liệu Web BỘT** (`bot-web/` — sẵn sàng chạy local hoặc deploy lên Cloudflare Pages, gồm trọn bộ 26 đầu sách Giai đoạn 1 ở định dạng Clean JSON + hình ảnh Việt hóa WebP, không chứa dữ liệu phản biện nội bộ).
+> 2. **Trọn bộ Quy trình & Công cụ Dịch Đợt 2 (v2.1 Zero-HITL)** — chỉ cần **1 đường link sách OpenStax duy nhất** để cào, chuẩn hóa thuật ngữ theo 6 Kho Lĩnh vực, dịch văn bản/MathML/hình ảnh, biên dịch cập nhật thẳng vào `bot-web/`, và vượt qua Audit 6 Tầng.
 
 ---
-*Dự án Bột - Vì một nền giáo dục mở và công bằng.*
+
+## 1. Cấu trúc Kho Tri thức, Công cụ & Dữ liệu Web BỘT (All-in-One Standalone Repo)
+
+```text
+translate-agents/
+├── bot-web/                                # 🌐 100% Web BỘT hoàn chỉnh (deploy trực tiếp Cloudflare Pages)
+│   ├── index.html & _redirects             #    Ứng dụng đọc sách song ngữ BỘT SPA
+│   ├── data/books/                         #    books.json + 26 đầu sách Clean JSON (meta, toc, glossary, chapters; KHÔNG gồm comments)
+│   └── assets/                             #    Toàn bộ kho ảnh WebP Việt hóa + bộ tải Glossary v4 (.xlsx/.csv)
+├── .agents/skills/openstax-translate-v2/   # 🤖 Agent Skill tự động nhận diện (Antigravity / Codex / Claude / Cursor)
+│   ├── SKILL.md                            #    Runbook 8 bước Zero-HITL
+│   └── references/                         #    Bộ tài liệu quy chuẩn, dịch ảnh, Audit 6 tầng & Prompt Kit
+├── standards/                              # 📚 Kho Chân lý Máy đọc được (Machine-Readable Truth Packs)
+│   ├── global-style-rules.json             #    Quy chuẩn 01/02/03, số + USD, i/y (QĐ 1989), Mỹ/Hoa Kỳ, cấm "—"
+│   ├── system-terms.json & .csv            #    174 thuật ngữ hệ thống OpenStax (global + 6 lĩnh vực)
+│   ├── model-routing.json                  #    Cấu hình phân tầng AI (Maker ≠ Checker)
+│   └── domain-glossaries/                  #    6 Kho Glossary chuẩn biên dịch từ 26 cuốn đã biên tập (18.519 mục)
+│       ├── kinh-doanh.json                 #    (5.249 thuật ngữ)
+│       ├── khoa-hoc-tu-nhien.json          #    (4.932 thuật ngữ — chuẩn IUPAC CT GDPT 2018 + NĐ 86/2012)
+│       ├── khoa-hoc-xa-hoi.json            #    (4.970 thuật ngữ)
+│       ├── khoa-hoc-may-tinh.json          #    (1.495 thuật ngữ)
+│       ├── nhan-van.json                   #    (1.101 thuật ngữ)
+│       ├── toan-hoc.json                   #    (772 thuật ngữ)
+│       └── build-report.json               #    Báo cáo nguồn ưu tiên & xung đột đã giải quyết
+├── pipeline-v2/                            # ⚙️ Bộ công cụ thực thi v2.1 độc lập 100%
+│   ├── paths_v2.js                         #    Bộ định tuyến đường dẫn di động (tự nhận diện bot-web/ & books/)
+│   ├── init_book_v2.js                     #    Bước 0: Sinh book-style-sheet.json chuẩn 01/02/03 từ URL OpenStax
+│   ├── scrape_openstax_v2.js               #    Bước 1: Cào toàn bộ sách & ảnh từ 1 URL OpenStax duy nhất + Pre-flight Audit
+│   ├── glossary_v2.js                      #    Bước 2: Kế thừa cứng Kho Lĩnh vực + tách Delta + Audit Glossary
+│   ├── api_translate_v2.js                 #    Bước 4A: Dịch văn bản nạp 100% Glossary khớp + Ghi chú đa nghĩa (--all/--chapter/--file)
+│   ├── localize_mathml_v2.js               #    Bước 4B: Chuẩn hóa MathML/số/USD/chỉ số (0 byte chạm cột EN)
+│   ├── image_pipeline_v2.js                #    Bước 5: Kiểm kê 100% ảnh, Seamless Inpaint + Vector SVG + Contact Sheets
+│   ├── build_bot_v2.js & master_chapter_titles.json  # Bước 6: Biên dịch thẳng vào bot-web/ & tự cập nhật books.json
+│   ├── audit_book_v2.js                    #    Bước 7: Hệ thống Audit 6 Tầng (bot-web JSON + Ảnh + Link + Chrome E2E)
+│   └── build_domain_truth_packs.js         #    Bước 8: Tổng hợp & làm mới 6 Kho Chân lý sau khi hoàn thiện sách mới
+├── workflow/master-workflow.md             # 📖 Tài liệu Quy trình v2.1 chính thức
+├── .env.example                            # 🔑 Mẫu biến môi trường API (không chứa khóa bí mật)
+└── AGENTS.md                               # 🧭 Điểm vào tự động cho các AI Coding Agent
+```
+
+---
+
+## 2. Kiến trúc Quy trình 8 Bước Tự động (Nâng cấp từ Quy trình 7 Bước cũ)
+
+| Bước | Giai đoạn | Thư mục / Đầu ra | Cải tiến cốt lõi ở v2.1 |
+| :---: | :--- | :--- | :--- |
+| **0** | **Khởi tạo Hồ sơ Sách** | `<book>/book-style-sheet.json` | Tự áp quy chuẩn tên sách (`01`), 6 lĩnh vực (`02`), cấu trúc 3 vùng (`03`), tiền tệ `số + USD`, `i/y`, `Mỹ/Hoa Kỳ`, cấm `—`. |
+| **1** | **Scrape, Clean & Prep** | `01-raw/`, `02-clean/`, `04-prep/` | Tải 100% ảnh nội tuyến/callout/lời giải; gỡ `<mjx-container>` & `<annotation-xml>` ngay từ nguồn; kiểm Pre-flight Parity. |
+| **2** | **Thuật ngữ 3 Tầng** | `03-glossary-v2/`, `glossary.csv`, `v4.xlsx` | **Kế thừa cứng 100%** từ Kho Lĩnh vực + Kho Hệ thống; chỉ dùng AI suy luận cao (Maker → Critic) cho phần Delta mới; tự Audit về `0` lỗi. |
+| **3** | **Khóa ToC & Dry-run** | `toc.json`, chương mẫu | Khóa 3 vùng Đầu sách – Chương – Cuối sách (gồm đoạn *Về OpenStax* đóng băng); tự chạy thử & kiểm định 1 chương mẫu trước khi chạy toàn cuốn. |
+| **4** | **Dịch Văn bản + MathML** | `05-translated/` | Bỏ trần 35 từ/chunk, xóa prompt lạc hậu, nạp 100% thuật ngữ khớp kèm `Ghi chú` đa nghĩa; chạy pass chuyên biệt Việt hóa `<math>` (chỉ vế VI). |
+| **5** | **Dịch Ảnh 13 Tiêu chí** | `assets/*.vi.webp`, `qa_contact_sheets_v2/` | Kiểm kê 100% ảnh; phân loại 3 Track; tẩy chữ bằng Seamless Inpainting + vẽ chữ Vector SVG (**cấm hộp trắng & OCR fallback**); Vision Critic tự soi 100% Contact Sheets & sửa lặp. |
+| **6** | **Build BỘT Clean JSON** | `bot-web/data/books/<slug>/` | Chạy `pipeline-v2/build_bot_v2.js`: đọc thẳng `05-translated/` + `book-style-sheet.json`, tự cập nhật `books.json`, rewrite 100% ảnh nội tuyến trước khi prune, không xuất `comments.json`. |
+| **7** | **Audit 6 Tầng (Hard Gate)** | `audit_6_layers_report.json` | Kiểm trực tiếp trên `bot-web/` JSON, kho ảnh & **Chrome thật** trên 100% trường (gồm `*Bilingual` và nhãn ngắn `<15` ký tự) + **LLM Semantic Critic độc lập**. |
+| **8** | **Deploy & Knowledge Loop** | `bot-web/` → Cloudflare Pages | Chạy thử cục bộ hoặc `npm run deploy:bot`; cập nhật ngược thuật ngữ mới vào 6 Kho Lĩnh vực; áp **Giao thức Vá Phẫu Thuật 4 Đợt** nếu có phản hồi hậu kiểm. |
+
+---
+
+## 3. Hướng dẫn Dựng lại Web BỘT & Dịch Tiếp Đợt 2 (Quickstart)
+
+1. **Cài đặt phụ thuộc & cấu hình môi trường:**
+   ```bash
+   git clone https://github.com/Liberian-Book/translate-agents.git
+   cd translate-agents
+   npm install
+   cp .env.example .env   # Điền OPENAI_API_KEY và OPENAI_BASE_URL
+   ```
+2. **Dựng lại 100% Web BỘT đang chạy (26 đầu sách):**
+   ```bash
+   # Xem thử cục bộ ngay lập tức (không cần bước build nào thêm)
+   npx wrangler pages dev bot-web
+   # Hoặc deploy thẳng lên Cloudflare Pages của bạn
+   npx wrangler pages deploy bot-web --project-name <ten-du-an-cua-ban>
+   ```
+3. **Bắt đầu dịch cuốn sách Đợt 2 từ 1 link OpenStax duy nhất với AI Agent (Antigravity / Claude Code / Codex / Cursor):**
+   Mở repo và nhắn:
+   > *"Kích hoạt skill `openstax-translate-v2`, dịch trọn gói cuốn `<URL OpenStax>` theo quy trình v2.1 Zero-HITL, cập nhật vào `bot-web/` và đạt 0 lỗi trên Audit 6 Tầng."*
+4. **Hoặc chạy trực tiếp bằng CLI:** Xem đầy đủ bộ lệnh từ Bước 0 → Bước 8 tại [`AGENTS.md`](AGENTS.md) và [`workflow/master-workflow.md`](workflow/master-workflow.md).
+
+---
+*Dự án BỘT — Vì một nền giáo dục đại học mở, chuẩn mực và công bằng.*

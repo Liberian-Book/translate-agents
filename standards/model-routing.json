@@ -1,0 +1,60 @@
+{
+  "version": "2.1.0",
+  "description": "Tiered Model Routing cho Quy trình Dịch sách Giai đoạn 2 (Zero-HITL, Maker ≠ Checker). Cập nhật baseURL và model khi kích hoạt endpoint API mới.",
+  "api": {
+    "baseURL": "${OPENAI_BASE_URL}",
+    "apiKeyEnv": "OPENAI_API_KEY",
+    "timeoutMs": 240000,
+    "maxRetries": 3,
+    "retryDelayMs": 3000
+  },
+  "tiers": {
+    "glossary_maker": {
+      "role": "Sinh Delta Glossary 7 cột, phân tích từ đa nghĩa & nhãn hệ thống mới (Bước 2)",
+      "model": "gpt-6-luna",
+      "reasoningEffort": "high",
+      "maxOutputTokens": 8192,
+      "notes": "Khuyến nghị dùng model suy luận + tiếng Việt học thuật mạnh nhất sẵn có (vd: gpt-6-luna reasoning=high, Claude Sonnet/Opus hoặc Gemini Pro-XHigh)."
+    },
+    "glossary_critic": {
+      "role": "Phản biện độc lập Delta Glossary, phát hiện xung đột liên sách & rò rỉ đa nghĩa (Bước 2)",
+      "model": "gpt-6-luna",
+      "reasoningEffort": "high",
+      "preferDifferentFamily": true,
+      "maxOutputTokens": 8192,
+      "notes": "Ưu tiên model khác họ với glossary_maker (Maker ≠ Checker) khi proxy hỗ trợ đa nhà cung cấp."
+    },
+    "bulk_translate": {
+      "role": "Dịch song ngữ thân văn HTML hàng loạt (Bước 4A)",
+      "model": "gpt-6-luna",
+      "reasoningEffort": "low",
+      "reasoningEffortComplexDomains": "medium",
+      "complexDomains": ["nhan-van", "khoa-hoc-xa-hoi"],
+      "batchTokens": 3200,
+      "maxOutputTokens": 6144,
+      "notes": "Không dùng reasoningEffort=none như Giai đoạn 1; tối thiểu low để tuân thủ quy tắc số, USD, cấm gạch ngang dài và ghi chú đa nghĩa."
+    },
+    "mathml_subscripts": {
+      "role": "Lập bảng ánh xạ chỉ số tiếng Anh trong công thức MathML (Bước 4B)",
+      "model": "gpt-6-luna",
+      "reasoningEffort": "high",
+      "maxOutputTokens": 4096
+    },
+    "vision_triage_and_qa": {
+      "role": "Phân loại ảnh 3 Track, trích xuất/dịch nhãn & Vision Critic soi 100% Contact Sheets (Bước 5)",
+      "model": "gpt-6-luna",
+      "reasoningEffort": "high",
+      "maxAutoRetries": 2,
+      "maxOutputTokens": 4096
+    },
+    "semantic_critic": {
+      "role": "Phản biện ngữ nghĩa độc lập cặp EN-VI trên 100% chương (Bước 7 - Tầng 4)",
+      "model": "gpt-6-luna",
+      "reasoningEffort": "high",
+      "preferDifferentFamily": true,
+      "maxOutputTokens": 6144,
+      "notes": "Bắt buộc bật reasoning=high (hoặc dùng model khác họ với bulk_translate) để bắt lỗi dịch sai ý, mất tình thái may/might/some, văn phong AI-ese và rò rỉ đa nghĩa."
+    }
+  }
+}
+
